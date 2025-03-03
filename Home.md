@@ -1,1 +1,25 @@
 Welcome to the django-layout wiki!
+
+İşte numaralanmış liste:
+
+1. [Giriş](https://github.com/qiyascc/django-layout/wiki/Giri%C5%9F)
+2. [Layihə Strukturu](https://github.com/qiyascc/django-layout/wiki/Layih%C9%99-Strukturu)
+3. [Qurulum Prosesi](https://github.com/qiyascc/django-layout/wiki/Qurulum-Prosesi)
+4. [Lisenziya və Qanuni Məsələlər](https://github.com/qiyascc/django-layout/wiki/Lisenziya-v%C9%99-Qanuni-M%C9%99s%C9%99l%C9%99l%C9%99r)
+5. [Monitoring və Logging](https://github.com/qiyascc/django-layout/wiki/Monitoring-v%C9%99-Logging)
+6. [Beynəlxalqlaşma (i18n)](https://github.com/qiyascc/django-layout/wiki/Beyn%C9%99lxalqla%C5%9Fma-(i18n))
+7. [Makefile | Linting və Formatlama](https://github.com/qiyascc/django-layout/wiki/Makefile-%7C-Linting-v%C9%99-Formatlama)
+8. [İstifadəçi Autentifikasiyası](https://github.com/qiyascc/django-layout/wiki/%C4%B0stifad%C9%99%C3%A7i-Autentifikas%C4%B1yasi)
+9. [Təhlükəsizlik Tədbirləri](https://github.com/qiyascc/django-layout/wiki/T%C9%99hl%C3%BCk%C9%99sizlik-T%C9%99dbirl%C9%99ri)
+10. [Xəta Səhifələrinin İşlənməsi](https://github.com/qiyascc/django-layout/wiki/X%C9%99ta-S%C9%99hif%C9%99l%C9%99rinin-%C4%B0%C5%9Fl%C9%99nm%C9%99si)
+11. [Əlavə Xüsusiyyətlər](https://github.com/qiyascc/django-layout/wiki/%C6%8Flav%C9%99-X%C3%BCsusiyy%C9%99tl%C9%99r)
+12. [Versiya Nəzarəti Strategiyası](https://github.com/qiyascc/django-layout/wiki/Versiya-N%C9%99zar%C9%99ti-Strategiyas%C4%B1)
+13. [Admin Panel Tənzimləmələri](https://github.com/qiyascc/django-layout/wiki/Admin-Panel-T%C9%99nziml%C9%99m%C9%99l%C9%99ri)
+14. [Performans Optimizasiyası](https://github.com/qiyascc/django-layout/wiki/Performans-Optimizasiyas%C4%B1)
+15. [Pluginlər və Genişləndirmələr](https://github.com/qiyascc/django-layout/wiki/Pluginl%C9%99r-v%C9%99-Geni%C5%9Fl%C9%99ndirm%C9%99l%C9%99r)
+16. [Test və Keyfiyyət Təminatı](https://github.com/qiyascc/django-layout/wiki/Test-v%C9%99-Keyfiyy%C9%99t-T%C9%99minat%C4%B1)
+17. [Təlim və İnkişaf](https://github.com/qiyascc/django-layout/wiki/T%C9%99lim-v%C9%99-%C4%B0nki%C5%9Faf)
+18. [Tənzimləmə və Konfiqurasiya](https://github.com/qiyascc/django-layout/wiki/T%C9%99nziml%C9%99m%C9%99-v%C9%99-Konfiqurasiya)
+19. [Təmir və Problem Həlli](https://github.com/qiyascc/django-layout/wiki/T%C9%99mir-v%C9%99-Problem-H%C9%99lli)
+20. [Deployment Prosesi](https://github.com/qiyascc/django-layout/wiki/Deployment-Prosesi)
+21. [Development və Production Mühitləri](https://github.com/qiyascc/django-layout/wiki/Development-v%C9%99-Production-M%C3%BChitl%C9%99ri)
